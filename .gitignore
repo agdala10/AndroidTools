@@ -1,0 +1,18 @@
+# Generados / reconstruibles
+dist/
+__pycache__/
+*.py[cod]
+*.log
+*.ab
+.first_run_done
+
+# Datos personales / resultados locales
+/android_backups/
+/Descargas/
+*.quark.log
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+*.swp

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <rect x="18" y="18" width="220" height="220" rx="44" fill="none" stroke="url(#accent)" stroke-width="4"/>
+  <rect x="86" y="58" width="84" height="140" rx="20" fill="none" stroke="#e6edf3" stroke-width="7"/>
+  <path d="M86 92h84" stroke="#38bdf8" stroke-width="7"/>
+  <circle cx="128" cy="170" r="9" fill="#38bdf8"/>
+  <path d="M148 58l22-22 14 14-22 22z" fill="#fbbf24"/>
+  <text x="128" y="232" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e6edf3">Androtools</text>
+</svg>

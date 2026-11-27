@@ -1,0 +1,6 @@
+#!/home/master/androtools/tools/extras/venv/bin/python3
+import sys
+from quark.freshquark import entry_point
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(entry_point())

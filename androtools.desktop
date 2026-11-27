@@ -1,0 +1,18 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Androtools
+GenericName=Android Backup & Diagnostic Toolkit
+Comment=Powered by Agdala 2026 — Telegram: https://t.me/Agdala10
+Exec=/home/master/androtools/lanzar-androtools.sh
+Icon=androtools
+Terminal=false
+Categories=Utility;
+Keywords=android;adb;backup;whatsapp;root;magisk;bloatware;development;system;
+StartupNotify=true
+Actions=terminal;
+
+[Desktop Action terminal]
+Name=Abrir en terminal
+Icon=utilities-terminal
+Exec=gnome-terminal -e /home/master/androtools/androtools.sh
